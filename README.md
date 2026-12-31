@@ -12,9 +12,10 @@ The result is one offline HTML file you can walk around in, on desktop or phone.
 
 | Folder | What it is |
 |---|---|
-| [`anime-world/`](anime-world/) | The skill itself: `SKILL.md`, style and scene references, CLI scripts and the engine |
+| [`skills/anime-world/`](skills/anime-world/) | The skill itself: [`SKILL.md`](skills/anime-world/SKILL.md), style and scene references, CLI scripts and the engine. This is the folder that gets installed |
 | [`process/`](process/PROCESS.md) | How the skill was made: every round of feedback, what was rejected and why, with renders |
 | [`examples/dawn-boulevard/`](examples/dawn-boulevard/) | A world made with the finished skill, published on here.now. Includes the built HTML, its scene source and screenshots |
+| [`docs/verification/`](docs/verification/) | Test records from development: build and check logs, engine comparison, desktop and phone screenshots, mouse-look demo |
 
 ## How it works
 
@@ -27,15 +28,61 @@ The result is one offline HTML file you can walk around in, on desktop or phone.
 
 The style is locked. The reference decides *what* is in the world (place, layout, camera, time of day, weather), never *how* it is painted. A dark, warm photo still becomes a blue-white anime day.
 
-## Using the skill
+## Install
 
-The skill follows the common `SKILL.md` format used by Claude Code and similar agents. Copy the folder into your skills directory, for example:
+The skill uses the common `SKILL.md` format, so it works with Claude Code, Codex, Cursor and other agents that read agent skills. Install it with the [`skills`](https://skills.sh/) CLI:
 
 ```sh
-cp -R anime-world ~/.claude/skills/
+npx skills add https://github.com/oscarqht/anime-world-skill --skill anime-world
 ```
 
-Then send the agent a picture, video or link and ask for an anime world (or "3D 動漫場景", "動漫風世界", "夢境").
+The short form does the same, because this repo holds only one skill:
+
+```sh
+npx skills add oscarqht/anime-world-skill
+```
+
+The CLI asks which agents to install to and whether to install for the current project or for your user. To answer up front, for example for Claude Code across all your projects:
+
+```sh
+npx skills add oscarqht/anime-world-skill --skill anime-world -a claude-code -g
+```
+
+Other useful commands:
+
+```sh
+npx skills add oscarqht/anime-world-skill --list   # show the skills in this repo without installing
+npx skills list                                    # show installed skills (add -g for global ones)
+npx skills update anime-world                      # update to the latest version
+npx skills remove anime-world                      # uninstall
+```
+
+### Let your agent install it
+
+Paste this prompt into your agent (Claude Code, Codex, Cursor…):
+
+```text
+Please install the `anime-world` agent skill from https://github.com/oscarqht/anime-world-skill by running `npx skills add https://github.com/oscarqht/anime-world-skill --skill anime-world`. Then check that the skill is installed, tell me which requirements are missing on this computer (Node 20+, ffmpeg and ffprobe, Google Chrome), and tell me how to use it.
+```
+
+中文版本：
+
+```text
+請幫我安裝 `anime-world` agent skill：執行 `npx skills add https://github.com/oscarqht/anime-world-skill --skill anime-world`。安裝後確認 skill 已經裝好，檢查這部電腦缺少哪些需求（Node 20+、ffmpeg 和 ffprobe、Google Chrome），再告訴我怎樣使用它。
+```
+
+### Manual install
+
+Without the CLI, copy the skill folder into your agent's skills directory, for example for Claude Code:
+
+```sh
+git clone https://github.com/oscarqht/anime-world-skill
+cp -R anime-world-skill/skills/anime-world ~/.claude/skills/
+```
+
+### Using it
+
+Send the agent a picture, video or link and ask for an anime world (or "3D 動漫場景", "動漫風世界", "夢境").
 
 **Requirements:** Node 20+, ffmpeg with ffprobe, Google Chrome. Creating a world downloads `three`, `esbuild` and `playwright-core` from npm. Drawing people needs an image generator that accepts reference pictures; without one you can still build a world without people.
 

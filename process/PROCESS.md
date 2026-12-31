@@ -1,6 +1,6 @@
 # How the anime-world skill was made
 
-The skill came out of one long conversation between the author and an AI coding agent, on 30–31 December 2026. The author never wrote code. They looked at each result, said what was wrong, and approved the skill only when the pictures matched what they had in mind. Every rule in [`SKILL.md`](../anime-world/SKILL.md) and [`references/style.md`](../anime-world/references/style.md) traces back to one of the corrections below.
+The skill came out of one long conversation between the author and an AI coding agent, on 30–31 December 2026. The author never wrote code. They looked at each result, said what was wrong, and approved the skill only when the pictures matched what they had in mind. Every rule in [`SKILL.md`](../skills/anime-world/SKILL.md) and [`references/style.md`](../skills/anime-world/references/style.md) traces back to one of the corrections below.
 
 The author's messages are quoted in the original Cantonese or Mandarin, with an English translation.
 
