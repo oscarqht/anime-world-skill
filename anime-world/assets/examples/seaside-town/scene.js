@@ -11,7 +11,7 @@ const H = level(base, [[slope, 2.1], [coast, 2.4]]), at = (x, z, up) => [x, H(x,
 
 export default {
   title: '汐見坂', lang: 'zh-HK',
-  ui: { play: '播放', stop: '停止', tip: '拖曳睇四周，WASD 行，滾輪縮放，F 切換夢境，H 收起介面', load: '畫緊風景…', dream: ['夢境淡出', 'AI 補全'], reach: '淡出範圍', walkLabel: '行路', walk: [['KeyW', '↑', '向前行'], ['KeyA', '←', '向左行'], ['KeyS', '↓', '向後行'], ['KeyD', '→', '向右行']] },
+  ui: { play: '播放', stop: '停止', tip: '撳一下鎖定滑鼠睇四周（Esc 解除），WASD 行，滾輪縮放，H 收起介面', tipLocked: '郁滑鼠睇四周，Esc 解除鎖定', load: '畫緊風景…', walkLabel: '行路', walk: [['KeyW', '↑', '向前行'], ['KeyA', '←', '向左行'], ['KeyS', '↓', '向後行'], ['KeyD', '→', '向右行']] },
   looks: { day: '日間', evening: '黃昏', night: '夜晚', rain: '落雨', snow: '落雪' }, // buttons cycle through these, first one is the start
   height: H, hill, bounds: [-80, 80, -34, 58], focus: { near: [0, -6], far: [0, -40] }, sky: { turn: -8 },
   dream: { from: [0], bounds: [-80, 80, -34, 74] }, // shots taken from the reference. What they never show fades into the sky

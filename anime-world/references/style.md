@@ -48,7 +48,7 @@ The user asked for this and approved it on the banyan lane: places the picture o
 - The coverage is only as true as the rebuilt camera. Match the reference framing, field of view and aspect ratio (`a`) before judging the fade.
 - Much more sky shows than in a filled-in world. Give it good clouds: `dream.clouds` near 1 and `dream.turn` to bring the tall tower into the main views.
 - At night the `night` look switches to a deeper sky by itself (`dreamSky`). The first night sky was too light for the deep blue the user described.
-- The viewer starts in the dream, sees the world grow out of the sky, and can switch to the filled-in world (button or F) and change the fade distance.
+- The viewer starts in the dream and sees the world grow out of the sky. The dream is the only mode: there is no button, key or slider for the filled-in world or the fade distance, which stays at 1. Only the tools look at the filled-in world (`shoot --fill`, `people`).
 
 ## People
 - Hand-drawn characters from a character sheet, approved on seven people. 3D people were rejected twice. `people.md` has the prompts and the steps.

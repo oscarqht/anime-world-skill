@@ -6,13 +6,13 @@ Units are metres. x is right, y up, z towards the viewer: at yaw 0 cameras look 
 
 | Key | Meaning |
 |---|---|
-| `title`, `lang`, `ui` | Page title, language code, texts: `play`, `stop`, `tip`, `load`, `fail`, `dream` (two button texts: dream, filled in), `reach` (fade distance), `walkLabel` and `walk` (phone buttons, copy them from `seaside-town`) |
+| `title`, `lang`, `ui` | Page title, language code, texts: `play`, `stop`, `tip` (mention the click that locks the mouse and Esc), `tipLocked` (shown while the mouse is locked), `load`, `fail`, `walkLabel` and `walk` (phone buttons, copy them from `seaside-town`) |
 | `looks` | `{ day: 'Day', evening: 'Evening' }`: key is the look, value the button text. The first one is the start |
 | `lookOverrides` | Changed or new looks, see `style.md` |
 | `height(x, z)` | Ground height. Pure function, also used for walking and `locate` |
 | `hill(x, z)` | Metres of wooded hill at a point, 0 on flat land |
 | `shots` | Up to 9: `{ n: name, p: [x, y, z], t: [x, y, z] target, f: vertical field of view }`. Optional `a` (aspect ratio when the reference is not 16:9), `roll` (tilted camera, radians), `move` (camera travel while playing), `look`, `focus: [x, z]` |
-| `dream` | `{ from: [0] }` turns on the dream fade. `from` lists the shots taken from the reference, 0 is the first, or extra cameras `{ p, t, f, a, roll }`, 12 at most. Optional: `bounds` (wider walking limits, so the viewer can step out of the picture and look back), `clouds` and `turn` (replace the `sky` values), `sky: { night: [4 colours] }` |
+| `dream` | `{ from: [0] }` turns on the dream fade, the only mode the viewer shows. `from` lists the shots taken from the reference, 0 is the first, or extra cameras `{ p, t, f, a, roll }`, 12 at most. Optional: `bounds` (wider walking limits, so the viewer can step out of the picture and look back), `clouds` and `turn` (replace the `sky` values), `sky: { night: [4 colours] }` |
 | `focus` | `{ near: [x, z], far: [x, z] }`: centres of the sharp 88 m and soft 380 m shadow areas |
 | `bounds` | Walking limits `[x0, x1, z0, z1]` |
 | `sky` | `{ turn: degrees to the right, clouds: 0..1 }`. At turn 0 the tall tower stands at 13 degrees, a second one at 178 |
