@@ -23,7 +23,7 @@ The result is one offline HTML file you can walk around in, on desktop or phone.
 3. **People** (if any) are designed as Japanese anime characters first: an image model draws a character sheet and a turnaround, which are cut into drawings and placed as 8-direction billboards. People are never modelled in 3D.
 4. **Build** `src/scene.js` from a kit of about 45 parts (roads, houses, poles and wires, trees, water…), then grass.
 5. **Refine** against the reference until horizon and main shapes sit within about 5% of the frame, and every day shot passes the `blue-white` tone check.
-6. **Check** controls, every look (day, sunset, deep night, rain, snow), dream controls, phone layout and frame rate (40 fps or more).
+6. **Check** controls, mouse lock, every look (day, sunset, deep night, rain, snow), the dream fade, phone layout and frame rate (40 fps or more).
 
 The style is locked. The reference decides *what* is in the world (place, layout, camera, time of day, weather), never *how* it is painted. A dark, warm photo still becomes a blue-white anime day.
 
@@ -43,7 +43,7 @@ The scripts were written inside the Alpha Bro agent app and mention it in a few 
 
 ## Controls in a finished world
 
-Look, walk (also on phones), zoom, part the grass, switch shots, play a camera tour, change time and weather, switch between the dream fade and the filled-in world, and set the fade distance.
+The world always shows the dream fade; there is no switch to a filled-in world. Click once to lock the mouse, then move it to look around without holding a button (Esc releases it). Dragging still turns the view on phones and where the browser refuses the lock. Walk (WASD, or buttons on phones), zoom, part the grass, switch shots (1-9), play a camera tour, change time and weather (L), and hide the controls (H).
 
 ## Credits
 

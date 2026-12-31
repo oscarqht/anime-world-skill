@@ -1,0 +1,18 @@
+Renderer below. Real Pointer Lock in Chromium driven by Playwright (mode visual/quick). Esc: Playwright key events go to the page, so the page Esc handler releases the lock here; in a real Chrome the browser itself also releases it on Esc.
+renderer ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version)
+#dream element present: false | dream on at start: true
+visible elements in the top-right corner: []
+before click {"yaw":0.018,"pitch":-0.113,"locked":false,"tip":"撳一下鎖定滑鼠睇四周（Esc 解除），WASD 行，滾輪縮放，H 收起介面","film":false}
+after one click on the world {"yaw":0.018,"pitch":-0.113,"locked":true,"tip":"郁滑鼠睇四周，Esc 解除鎖定","film":false}
+after moving the mouse right and up with no button held {"yaw":-0.153,"pitch":-0.042,"locked":true,"tip":"郁滑鼠睇四周，Esc 解除鎖定","film":false} | yaw change -0.171 (negative = turned right) | pitch change 0.071 (positive = looked up)
+after moving the mouse left and down {"yaw":0.037,"pitch":-0.127,"locked":true,"tip":"郁滑鼠睇四周，Esc 解除鎖定","film":false}
+after Esc {"yaw":0.037,"pitch":-0.127,"locked":false,"tip":"撳一下鎖定滑鼠睇四周（Esc 解除），WASD 行，滾輪縮放，H 收起介面","film":false}
+bottom bar after Esc: clicked shot 3 -> {"shot":3,"locked":false}
+Play pressed, tour running: true
+click + mouse move during the tour -> {"yaw":-0.022,"pitch":-0.107,"locked":true,"tip":"郁滑鼠睇四周，Esc 解除鎖定","film":false}
+lock refused (simulated), drag instead -> locked false | yaw change 0.247
+phone: #dream present false | tip shown false
+console errors []
+locked, shot 1 tilted down -> {"locked":true,"touch":[0.84,23.96],"centreGroundHit":[0.75,19.27],"dist":8.26}
+locked, shot 2 tilted down -> {"locked":true,"touch":[-1.21,-24.35],"centreGroundHit":[-0.77,-21.58],"dist":8.05}
+unlocked, cursor at (300,700) -> {"touch":[-0.32,24.06],"cursorGroundHit":[-2.19,19.54]}

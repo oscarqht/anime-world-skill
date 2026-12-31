@@ -23,14 +23,14 @@ Read `references/style.md` before touching light, colour, clouds or grass, `refe
 2. Never put a painterly or oil filter over the whole picture. That version was rejected outright. Brush strokes belong to grass only, and the engine already does this.
 3. Follow the reference's time of day and weather with the matching look. Never fall back to a sunny day because it is easier. A daytime photo that is dark because of shade or a dim camera is still a sunny day: use `day` and the shaded-place recipe in `references/style.md`.
 4. Use the dream fade for every world made from a reference (`dream` in the scene, see `references/style.md`). Do not present invented surroundings as if the reference had shown them. Leave it out only when the user asks for a complete world, or when there is no reference.
-5. Put the effort where the reference looks: the covered places get the full detail. Complete the rest simply (backs of houses, ground, some trees), because the viewer can switch to the filled-in world.
+5. Put the effort where the reference looks: the covered places get the full detail. Complete the rest simply (backs of houses, ground, some trees), because the dream fades it into the sky.
 6. Accept any subject. Cities and interiors are reinterpreted with simplified models. People are never modelled in 3D, the user rejected that twice. Design each one as a Japanese anime character first (a character sheet), then place the drawings with `kit.actor`, as `references/people.md` describes. List what was simplified or guessed in the final reply.
 7. Fill the covered places with specific, believable things: poles and wires, signs, walls, vending machines, laundry, flowers at the roadside. An empty field with nice light was not enough.
-8. Keep the standard controls: look, walk (also on phones), zoom, part the grass, switch shots, play, change the time or weather, switch between dream and filled in, set the fade distance. Add scene actions (such as calling a train) only when they suit the place.
+8. Keep the standard controls: look (a click locks the mouse, then moving it turns the view without holding a button, Esc releases it; dragging on phones), walk (also on phones), zoom, part the grass, switch shots, play, change the time or weather. The dream is the only mode: there is no button, key or slider to switch it off or change the fade distance. Add scene actions (such as calling a train) only when they suit the place.
 9. If you can view images, look at the references and at your own renders. If you cannot, work from the text maps and the `tone` numbers and say so. Never claim to have seen an image you only measured.
 10. Deliver locally, then ask whether to publish. Publish only after a clear yes for this world, using a hosting skill such as here-now when available.
 11. Work in the task folder, never inside the skill folder. Do not put reference media in the published file. If the reference has a known author, suggest crediting them.
-12. Reply in the user's language, and write the interface text (`ui` including `dream`, `reach` and `walk`, shot names, look names) and the character sheets in it too.
+12. Reply in the user's language, and write the interface text (`ui` including `tip`, `tipLocked` and `walk`, shot names, look names) and the character sheets in it too.
 
 ## Requirements
 
@@ -58,7 +58,7 @@ Set `AW=<skill folder>/scripts/aw.mjs`. Run everything after step 1 inside the w
 - Reference shots print `dream keeps` 90% or more, and the extra views roughly 20% to 90%. A view that keeps almost nothing is only sky, so replace it.
 - Clouds, sky and grass follow the rules in `references/style.md`.
 - Everyone in the reference is recognisable, stands in the right place, and `people` reports no unexplained problem.
-- `check` prints ALL PASSED. It includes the people from all sides, the dream controls, every look, the phone layout and at least 40 fps.
+- `check` prints ALL PASSED. It includes the mouse lock, the people from all sides, the dream (on from the start, no controls for it), every look, the phone layout and at least 40 fps.
 
 Mean colour error is only a rough guide, and it goes up when a dark photo becomes a blue-white scene. That is expected. Structure and light matter more than a low number.
 

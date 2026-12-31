@@ -2,7 +2,7 @@
 import { H, rx, ry, RAIL, rice, plot, hill, LEV, HOUSES, nearHouse, riceTone, pathD, at } from './land.js'; import { sm, vn, fbm } from './engine/land.js';
 export default {
   title: '稻穗坂 — 3D 動漫鄉郊', lang: 'zh-HK',
-  ui: { play: '播放', stop: '停止', tip: '拖曳睇四周，WASD 行，滾輪縮放，H 收起介面', load: '畫緊風景…', fail: '呢個瀏覽器開唔到 3D 場景：' },
+  ui: { play: '播放', stop: '停止', tip: '撳一下鎖定滑鼠睇四周（Esc 解除），WASD 行，滾輪縮放，H 收起介面', tipLocked: '郁滑鼠睇四周，Esc 解除鎖定', load: '畫緊風景…', fail: '呢個瀏覽器開唔到 3D 場景：' },
   looks: { day: '日間', evening: '黃昏' }, bounds: [-90, 110, -130, 60], focus: { near: [-2, -14], far: [0, -60] }, height: H, hill,
   shots: [
     { n: '坡道', p: [-1.35, 1.85, 13.6], t: [-.2, 3.75, -30], f: 43 }, { n: '巴士站', p: [.5, 1.5, 4.9], t: [-6.5, 1.85, -1.5], f: 43 }, { n: '平交道', p: [-1.75, 1.55, -21.5], t: [1.1, 3.55, -40], f: 44 },

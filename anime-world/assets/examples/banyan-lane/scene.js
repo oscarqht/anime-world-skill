@@ -25,10 +25,9 @@ export default {
   ui: {
     play: '播放巡遊',
     stop: '停止巡遊',
-    tip: '拖曳望四周 · WASD 行路 · 滾輪縮放 · F 切換夢境 · H 收起介面',
+    tip: '撳一下鎖定滑鼠望四周（Esc 解除）· WASD 行路 · 滾輪縮放 · H 收起介面',
+    tipLocked: '郁滑鼠望四周 · Esc 解除鎖定',
     load: '載入榕蔭斜巷…',
-    dream: ['夢境淡出', 'AI 補全'],
-    reach: '淡出範圍',
     fail: '瀏覽器暫時顯示唔到 3D 場景。 ',
     walkLabel: '行路',
     walk: [
