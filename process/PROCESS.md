@@ -1,6 +1,6 @@
-# How the anime-world skill was made
+# How the Yumekai skill was made
 
-The skill came out of one long conversation between the author and an AI coding agent, on 30–31 December 2026. The author never wrote code. They looked at each result, said what was wrong, and approved the skill only when the pictures matched what they had in mind. Every rule in [`SKILL.md`](../skills/anime-world/SKILL.md) and [`references/style.md`](../skills/anime-world/references/style.md) traces back to one of the corrections below.
+The skill came out of one long conversation between the author and an AI coding agent, on 30–31 December 2026. The author never wrote code. They looked at each result, said what was wrong, and approved the skill only when the pictures matched what they had in mind. Every rule in [`SKILL.md`](../skills/yumekai/SKILL.md) and [`references/style.md`](../skills/yumekai/references/style.md) traces back to one of the corrections below.
 
 The author's messages are quoted in the original Cantonese or Mandarin, with an English translation.
 
@@ -84,7 +84,7 @@ The clumped grass from the first demo was moved into the anime scene, with its b
 
 **Rules:** cool white daylight that overexposes, with blue-violet shade. Brush strokes belong to grass only.
 
-## 5. anime-world v1
+## 5. Yumekai v1
 
 > ok pls update the skill
 
@@ -92,7 +92,7 @@ The engine became a kit of about 45 reusable parts (buildings, streets, plants a
 
 ![Seaside town in five looks](images/06-seaside-town-looks.jpg)
 
-The new engine rebuilt the approved countryside with almost no pixel difference, and the skill was saved as `anime-world`.
+The new engine rebuilt the approved countryside with almost no pixel difference, and the skill was saved as `anime-world` (since renamed Yumekai, `yumekai`).
 
 ## 6. Lock the blue-white tone
 
