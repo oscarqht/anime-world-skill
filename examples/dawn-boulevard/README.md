@@ -18,9 +18,11 @@ Tested with desktop controls, walking by touch on a phone, the dream fade and of
 
 ## Film
 
+This 22-second film shows one photo becoming an interactive 3D world. It opens on the source photo, which turns into the 3D sunset from the same angle. In one take, the camera then pans slowly from right to left through a lamplit night, snow, rain and a clear morning. Everything fades to white, and the project name, Yumekai, appears in letters filled with scenes from the film. Places the photo never showed fade into the sky.
+
 Download the 60 fps film in [1080p](dawn-boulevard-film.mp4) or [4K](dawn-boulevard-film-4k.mp4). Both files use Git LFS.
 
-The score uses Salamander Grand Piano V3 samples by Alexander Holm, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+The music is an original solo piano piece, gentle and a little wistful. It uses Salamander Grand Piano V3 samples by Alexander Holm, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 ## Files
 
