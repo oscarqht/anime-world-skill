@@ -1,0 +1,128 @@
+===== check new-seaside-town
+[browser] quick ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version) accelerated
+[browser] full ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version) accelerated
+{
+ "mouseLock": true,
+ "mouseLook": true,
+ "mouseRelease": true,
+ "dragLook": true,
+ "zoom": true,
+ "walk": true,
+ "rise": true,
+ "shotKeys": true,
+ "shotButtons": true,
+ "look evening": true,
+ "look night": true,
+ "look rain": true,
+ "look snow": true,
+ "look day": true,
+ "person student": true,
+ "person commuter": true,
+ "noDreamControls": true,
+ "dreamDefault": true,
+ "dreamStays": true,
+ "dreamFade": true,
+ "dreamBack": true,
+ "film": true,
+ "hideControls": true,
+ "offline": true,
+ "phoneLayout": true,
+ "fps": {
+  "shot 1": 60,
+  "shot 2": 60,
+  "shot 3": 60,
+  "shot 4": 60,
+  "shot 5": 60,
+  "shot 6": 60,
+  "evening": 60,
+  "night": 60,
+  "rain": 60,
+  "snow": 60
+ },
+ "renderScale": 1,
+ "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version)"
+}
+no console errors
+ALL PASSED
+exit 0
+===== check new-countryside
+[browser] quick ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version) accelerated
+[browser] full ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version) accelerated
+{
+ "mouseLock": true,
+ "mouseLook": true,
+ "mouseRelease": true,
+ "dragLook": true,
+ "zoom": true,
+ "walk": true,
+ "rise": true,
+ "shotKeys": true,
+ "shotButtons": true,
+ "look evening": true,
+ "look day": true,
+ "button 叫火車": true,
+ "noDreamControls": true,
+ "film": true,
+ "hideControls": true,
+ "offline": true,
+ "phoneLayout": true,
+ "fps": {
+  "shot 1": 60,
+  "shot 2": 60,
+  "shot 3": 60,
+  "shot 4": 60,
+  "shot 5": 60,
+  "shot 6": 60,
+  "evening": 60
+ },
+ "renderScale": 1,
+ "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version)"
+}
+no console errors
+ALL PASSED
+exit 0
+===== check new-banyan-lane
+[browser] quick ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version) accelerated
+[browser] full ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version) accelerated
+{
+ "mouseLock": true,
+ "mouseLook": true,
+ "mouseRelease": true,
+ "dragLook": true,
+ "zoom": true,
+ "walk": true,
+ "rise": true,
+ "shotKeys": true,
+ "shotButtons": true,
+ "look evening": true,
+ "look night": true,
+ "look rain": true,
+ "look snow": true,
+ "look day": true,
+ "noDreamControls": true,
+ "dreamDefault": true,
+ "dreamStays": true,
+ "dreamFade": true,
+ "dreamBack": true,
+ "film": true,
+ "hideControls": true,
+ "offline": true,
+ "phoneLayout": true,
+ "fps": {
+  "shot 1": 60,
+  "shot 2": 60,
+  "shot 3": 60,
+  "shot 4": 60,
+  "shot 5": 60,
+  "shot 6": 60,
+  "evening": 60,
+  "night": 60,
+  "rain": 60,
+  "snow": 60
+ },
+ "renderScale": 1,
+ "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version)"
+}
+no console errors
+ALL PASSED
+exit 0
