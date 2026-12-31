@@ -16,6 +16,12 @@ Made with the finished `anime-world` skill from one photo: a 2010 roadside photo
 
 Tested with desktop controls, walking by touch on a phone, the dream fade and offline loading. It ran at 56–60 fps on an Apple M1 Pro (ANGLE Metal).
 
+## Film
+
+Download the 60 fps film in [1080p](dawn-boulevard-film.mp4) or [4K](dawn-boulevard-film-4k.mp4). Both files use Git LFS.
+
+The score uses Salamander Grand Piano V3 samples by Alexander Holm, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
 ## Files
 
 - `index.html`: the published world, one self-contained file
