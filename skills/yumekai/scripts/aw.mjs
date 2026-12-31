@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// anime-world helper. Run `node aw.mjs help` for usage. Needs Node 20+, ffmpeg/ffprobe and Chrome.
+// yumekai helper. Run `node aw.mjs help` for usage. Needs Node 20+, ffmpeg/ffprobe and Chrome.
 import { execFileSync, spawn, spawnSync } from 'node:child_process';
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { fileURLToPath, pathToFileURL } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ASSETS = path.join(HERE, '..', 'assets'), [, , cmd = 'help', ...argv] = process.argv;

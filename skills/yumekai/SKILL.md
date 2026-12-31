@@ -1,5 +1,5 @@
 ---
-name: anime-world
+name: yumekai
 description: Turn reference images or videos into an explorable interactive 3D
   web world in the user's approved Japanese anime style (blue-white, overexposed
   sunlight, pale blue shade, glow and light shafts, layered clouds, lush clumped
@@ -7,11 +7,11 @@ description: Turn reference images or videos into an explorable interactive 3D
   sheets, and places the reference never shows fade into the sky like a dream.
   Use when the user sends a picture, video or link and wants a 3D scene, world,
   web app or film in this anime style, wants anime characters designed for such
-  a world ("角色設定", "動漫人物"), or asks for "anime world", "3D 動漫場景", "動漫風世界" or a
+  a world ("角色設定", "動漫人物"), or asks for "Yumekai", "anime world", "3D 動漫場景", "動漫風世界" or a
   dream-like world ("夢境").
 ---
 
-# Anime world
+# Yumekai
 
 Turn reference images or videos into an explorable 3D web world that looks like a modern Japanese anime background. The reference decides what is in the world: place, layout, camera, objects, time of day, weather. It never decides the tone. The style is locked: blue-white and overexposed, the look the user approved in the countryside example. A dark, warm or high-contrast photo is still rendered in that tone. What the reference shows is drawn in detail, and what it never shows fades into the sky, like walking into a dream. People are redrawn as anime characters, recognisable but in this style. Deliver one offline HTML file.
 

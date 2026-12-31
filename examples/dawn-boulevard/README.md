@@ -2,7 +2,7 @@
 
 **Live:** https://cedar-sleet-v6n5.here.now/ · **Offline:** download [`index.html`](index.html) and open it in a browser.
 
-Made with the finished `anime-world` skill from one photo: a 2010 roadside photo of a boulevard at dawn, taken into the sun. The prompt was just the photo plus `/anime-world`.
+Made with the finished `yumekai` skill from one photo: a 2010 roadside photo of a boulevard at dawn, taken into the sun. The prompt was just the photo plus `/anime-world` (the skill's name at the time; it is now `/yumekai`).
 
 ![Reference photo and the anime world](comparison.jpg)
 

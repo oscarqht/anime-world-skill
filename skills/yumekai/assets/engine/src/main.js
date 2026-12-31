@@ -3,7 +3,7 @@ import * as T from 'three'; import * as K from './engine/core.js'; import { crea
 import lightURL from './engine/cloud-light.webp'; import coverURL from './engine/cloud-cover.webp';
 const Q = new URLSearchParams(location.search), $ = s => document.querySelector(s), U = K.U, SHOTS = W0.shots, H = W0.height;
 const TX = { play: 'Play', stop: 'Stop', tip: 'Click to lock the mouse and look around (Esc releases it), WASD to walk, scroll to zoom, H hides the controls', tipLocked: 'Move the mouse to look around, Esc releases it', walkLabel: 'Walk', walk: [['KeyW', '↑', 'Forward'], ['KeyA', '←', 'Left'], ['KeyS', '↓', 'Back'], ['KeyD', '→', 'Right']], fail: 'This browser cannot show the 3D scene: ', ...W0.ui }, NAMES = W0.looks || { day: 'Day', evening: 'Evening' }, ORDER = Object.keys(NAMES);
-document.title = W0.title || 'Anime world'; document.documentElement.lang = W0.lang || 'en'; $('#tip').textContent = TX.tip; $('#load').textContent = TX.load || '';
+document.title = W0.title || 'Yumekai'; document.documentElement.lang = W0.lang || 'en'; $('#tip').textContent = TX.tip; $('#load').textContent = TX.load || '';
 for (const [k, v] of Object.entries(W0.lookOverrides || {})) K.LOOKS[k] = { ...K.LOOKS[v.from || k], ...v };
 const r = new T.WebGLRenderer({ canvas: $('#c'), antialias: false, powerPreference: 'high-performance', preserveDrawingBuffer: Q.has('bare') }); r.outputColorSpace = T.LinearSRGBColorSpace; r.toneMapping = T.NoToneMapping; r.autoClear = false; r.setClearColor(0x000000, 0);
 const scene = new T.Scene(), cam = new T.PerspectiveCamera(43, 16 / 9, .15, 4200); cam.rotation.order = 'YXZ'; const pipe = new K.Pipeline(r); if (W0.focus) Object.assign(pipe.focus, W0.focus); const FOCUS = { ...pipe.focus };
