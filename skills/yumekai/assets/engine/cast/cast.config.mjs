@@ -3,5 +3,5 @@
 export const text = { sheet: '角色設定', heights: '身高對比（cm）', sides: ['正面', '斜前', '側面', '斜後', '背面'] };
 
 export default [
-  // { name: 'student', title: '海邊高中生', h: 1.57, right: 'student-right', left: 'student-left' },
+  // { name: 'student', title: '海邊高中生', h: 1.57, paint: 'watercolour', right: 'student-right', left: 'student-left' },
 ];

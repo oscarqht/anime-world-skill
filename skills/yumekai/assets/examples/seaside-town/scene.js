@@ -35,7 +35,7 @@ export default {
     kit.house(9.6, -7.5, { yaw: E, roof: '#6d7f9f' }); kit.house(9.8, 5.2, { yaw: E, roof: '#b0705e', w: 8.5 }); kit.house(-10.4, -4.5, { yaw: W, roof: '#7488b4' }); kit.house(-12, 18, { yaw: W, roof: '#8a90a6' }); kit.house(16.5, 17, { yaw: E, roof: '#6d7f9f' }); kit.house(24, -18, { roof: '#93849b' });
     const y = (x, z) => H(x, z); kit.vending(4.1, y(4.1, -13.7), -13.7, E, 'v1', '#d9584d'); kit.vending(4.1, y(4.1, -12.5), -12.5, E, 'v2', '#dfe6ea'); kit.bicycle(3.4, y(3.4, -17.6), -17.6, W + .08); kit.mirror(-3.7, y(-3.7, -26.0), -26.0, .5); kit.postBox(3.3, y(3.3, -25.2), -25.2, 0); kit.stopSign(2.9, y(2.9, -24.4), -24.4, 0);
     kit.car(-15, y(-15, -29) + .05, -29.2, W, '#e9eef2'); kit.bench(-14, y(-14, -32.7), -32.7, Math.PI);
-    // Drawn people. These two belong to the example: put the people of your reference here instead, or nobody
+    // Painted people. These two belong to the example: put the people of your reference here instead, or nobody
     kit.actor({ cast: student, x: -.95, y: y(-.95, 15.5), z: 15.5, yaw: .75 }); kit.actor({ cast: commuter, x: 2.75, y: y(2.75, -13.4), z: -13.4, yaw: W });
     kit.powerLine([[-2.8, 44], [-3.0, 22], [-3.9, 2], [-2.8, -21]].map(([x, z], i) => kit.pole(x, z, { trafo: i % 2, lamp: i === 1 })));
     kit.powerLine([[-70, -26], [-46, -27], [-26, -27.6], [-4.4, -27.8], [20, -28.2], [46, -28]].map(([x, z]) => kit.pole(x, z, { yaw: W })));

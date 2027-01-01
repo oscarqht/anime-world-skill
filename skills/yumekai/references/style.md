@@ -51,9 +51,11 @@ The user asked for this and approved it on the banyan lane: places the picture o
 - The viewer starts in the dream and sees the world grow out of the sky. The dream is the only mode: there is no button, key or slider for the filled-in world or the fade distance, which stays at 1. Only the tools look at the filled-in world (`shoot --fill`, `people`).
 
 ## People
-- Hand-drawn characters from a character sheet, approved on seven people. 3D people were rejected twice. `people.md` has the prompts and the steps.
-- A drawing brings its own shadow tone. The scene only tints it as a whole with sun, shade, lamps and haze. A hard light edge across the card looked like a body cut in two.
-- The background burns to white, people do not: skin and clothes keep the colours of the character sheet.
+- Blurred figures in the same watercolour as the scenery, as if remembered from a dream. No ink lines, no readable face: only skin colour, a blush and a pale shadow. Hair, clothes, belongings and posture say who it is. `people.md` has the prompts and the steps.
+- Rejected: 3D people (twice), and flat anime drawings with ink lines and clear faces, which looked pasted onto the painted world.
+- They are softer than the scenery around them. The user chose this over darker, clearer figures, so do not sharpen or darken them.
+- A painting brings its own shadow tone. The scene only tints it as a whole with sun, shade, lamps and haze. A hard light edge across the card looked like a body cut in two.
+- The background burns to white, people do not: skin and clothes keep the pale colours of the character sheet.
 
 ## Movement
 Plants, rain and snow move on twelves (12 steps a second) like drawn animation, while the camera stays smooth. The engine does this.

@@ -1,0 +1,118 @@
+===== build (new world from the seaside-town example)
+outputs/index.html 1776 KB
+
+===== people
+[browser] visual ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version) accelerated
+1 student, 1.57 m
+  front      drawing 1 | seen 99% | shapes 0.81 | sharpness 0.3x the scenery | skin #edcabc -> #efd7cc
+  right 45   drawing 2 | seen 99% | shapes 0.76 | sharpness 0.4x the scenery | skin #eac7ba -> #e3cbc6
+  right side drawing 3 | seen 98% | shapes 0.75 | sharpness 0.3x the scenery | skin #ebc8ba -> #bea6b1
+  right back drawing 4 | seen 99% | shapes 0.76 | sharpness 0.3x the scenery | skin #edcdbf -> #c0acb7
+  back       drawing 5 | seen 99% | shapes 0.86 | sharpness 0.2x the scenery | skin #eecbbe -> #c4afba
+  left back  drawing 6 | seen 99% | shapes 0.76 | sharpness 0.3x the scenery | skin #eccabd -> #cdb4bb
+  left side  drawing 7 | seen 97% | shapes 0.82 | sharpness 0.3x the scenery | skin #ecc9bd -> #eed5cc
+  left 45    drawing 8 | seen 100% | shapes 0.78 | sharpness 0.3x the scenery | skin #ebc8bd -> #eed5cc
+  outputs/person-1.jpg
+2 commuter, 1.78 m
+  front      drawing 1 | seen 100% | shapes 0.93 | sharpness 0.2x the scenery | skin #f0cec2 -> #e1c7c7
+  right 45   drawing 2 | seen 99% | shapes 0.93 | sharpness 0.4x the scenery | skin #efcfc2 -> #dfc6c6
+  right side drawing 3 | seen 98% | shapes 0.91 | sharpness 0.4x the scenery | skin #efcec0 -> #dbc3c2
+  right back drawing 4 | seen 98% | shapes 0.91 | sharpness 0.3x the scenery | skin #eecdbf -> #c6b1b9
+  back       drawing 5 | seen 100% | shapes 0.97 | sharpness 0.3x the scenery | skin #efcbc1 -> #c6afba
+  left back  drawing 6 | seen 100% | shapes 0.95 | sharpness 0.3x the scenery | skin #f1d0c4 -> #cbb7c2
+  left side  drawing 7 | seen 100% | shapes 0.92 | sharpness 0.2x the scenery | skin #f2d0c4 -> #cbb4bd
+  left 45    drawing 8 | seen 100% | shapes 0.91 | sharpness 0.2x the scenery | skin #f0cec3 -> #e2c9ca
+  outputs/person-2.jpg
+every side shows its drawing
+exit 0
+
+===== check
+[browser] quick ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version) accelerated
+[browser] full ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version) accelerated
+{
+ "mouseLock": true,
+ "mouseLook": true,
+ "mouseRelease": true,
+ "dragLook": true,
+ "zoom": true,
+ "walk": true,
+ "rise": true,
+ "shotKeys": true,
+ "shotButtons": true,
+ "look evening": true,
+ "look night": true,
+ "look rain": true,
+ "look snow": true,
+ "look day": true,
+ "person student": true,
+ "person commuter": true,
+ "noDreamControls": true,
+ "dreamDefault": true,
+ "dreamStays": true,
+ "dreamFade": true,
+ "dreamBack": true,
+ "film": true,
+ "hideControls": true,
+ "offline": true,
+ "phoneLayout": true,
+ "fps": {
+  "shot 1": 60,
+  "shot 2": 60,
+  "shot 3": 60,
+  "shot 4": 60,
+  "shot 5": 60,
+  "shot 6": 60,
+  "evening": 60,
+  "night": 60,
+  "rain": 60,
+  "snow": 60
+ },
+ "renderScale": 1,
+ "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)"
+}
+no console errors
+ALL PASSED
+exit 0
+
+===== old and new engine, same scene and same people without the watercolour mark (0..255)
+seaside-town shot-1-fill.png   max  13  mean 0.00005  changed 0.0008%
+seaside-town shot-1.png        max  39  mean 0.00046  changed 0.0036%
+seaside-town shot-2-fill.png   max  16  mean 0.00005  changed 0.0003%
+seaside-town shot-2.png        max  14  mean 0.00004  changed 0.0001%
+seaside-town shot-3-fill.png   max   0  mean 0.00000  changed 0.0000%
+seaside-town shot-3.png        max   0  mean 0.00000  changed 0.0000%
+seaside-town shot-4-fill.png   max   3  mean 0.00001  changed 0.0000%
+seaside-town shot-4.png        max   3  mean 0.00001  changed 0.0000%
+seaside-town shot-5-fill.png   max   2  mean 0.00000  changed 0.0000%
+seaside-town shot-5.png        max   2  mean 0.00001  changed 0.0000%
+seaside-town shot-6-fill.png   max   1  mean 0.00000  changed 0.0000%
+seaside-town shot-6.png        max  14  mean 0.00004  changed 0.0006%
+countryside  shot-1-fill.png   max   1  mean 0.00000  changed 0.0000%
+countryside  shot-1.png        max   1  mean 0.00000  changed 0.0000%
+countryside  shot-2-fill.png   max   1  mean 0.00000  changed 0.0000%
+countryside  shot-2.png        max   1  mean 0.00000  changed 0.0000%
+countryside  shot-3-fill.png   max   0  mean 0.00000  changed 0.0000%
+countryside  shot-3.png        max   0  mean 0.00000  changed 0.0000%
+countryside  shot-4-fill.png   max   0  mean 0.00000  changed 0.0000%
+countryside  shot-4.png        max   1  mean 0.00000  changed 0.0000%
+countryside  shot-5-fill.png   max   0  mean 0.00000  changed 0.0000%
+countryside  shot-5.png        max   0  mean 0.00000  changed 0.0000%
+countryside  shot-6-fill.png   max   1  mean 0.00000  changed 0.0000%
+countryside  shot-6.png        max   1  mean 0.00000  changed 0.0000%
+banyan-lane  shot-1-fill.png   max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-1.png        max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-2-fill.png   max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-2.png        max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-3-fill.png   max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-3.png        max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-4-fill.png   max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-4.png        max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-5-fill.png   max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-5.png        max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-6-fill.png   max   0  mean 0.00000  changed 0.0000%
+banyan-lane  shot-6.png        max   0  mean 0.00000  changed 0.0000%
+
+===== control: seaside-town, old engine photographed twice
+shot-1 max 39 mean 0.00031 | shot-2 max 5 | shot-3 max 0 | shot-4 max 1 | shot-5 max 2 | shot-6 max 14 mean 0.00002
+
+===== face detection (macOS Vision), 16 cut views and 16 views in the scene: 0 faces

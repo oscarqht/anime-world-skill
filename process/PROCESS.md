@@ -166,11 +166,37 @@ The prompts were tested end to end on a fictional test photo (photo → characte
 
 `references/people.md` records the prompts and the fixes for two common mistakes: a view drawn facing the wrong side, and a bag that swaps shoulders. The new `cutout.js`, `people.mjs` and `sheet.mjs` scripts handle cutting, character sheets and the eight-direction check. The faceless figures in the default example were replaced with the approved student and commuter.
 
-**Rule:** people are never modelled in 3D. Design each one as an anime character first, then place the drawings.
+**Rule:** people are never modelled in 3D. Design each one as an anime character first, then place the drawings. (The anime drawing style was later replaced, see section 10.)
 
 ## 9. First real use
 
 With the finished skill, a different agent turned a single 2010 roadside photo into [Dawn Boulevard](../examples/dawn-boulevard/). The author then published it to [here.now](https://cedar-sleet-v6n5.here.now/).
+
+## 10. People again: from ink lines to dream watercolours
+
+The anime characters were approved on their own, but inside the world they looked pasted on:
+
+> 人物既艺术风格宜家同周边环境显得唔多一样，请修改成：同环境一样的手绘水彩风格，面容刻意做得很模糊，整体感觉像是梦境里模糊的人像。
+>
+> *The people's art style does not match the surroundings. Change it to the same hand-painted watercolour as the scenery, with faces deliberately very blurred, so that they feel like blurred figures in a dream.*
+
+Measured in the sea wall scene, the inked people were about three times as sharp as the scenery around them. The author chose the middle one of three blur levels ("cannot make them out") and kept the pale colours of the first samples. New samples made with the final prompts were then approved before any code changed. The people are now softer than the scenery close to them. The author was offered a darker, clearer version and kept the soft one.
+
+![Before with ink lines, now in watercolour](images/18-ink-vs-watercolour.jpg)
+![Both example people from all eight sides](images/19-watercolour-all-angles.jpg)
+
+What changed in the skill:
+
+- **Prompts** in `references/people.md`: no lines, large calm washes, no feature in the face. The character sheet has no heads with expressions any more. A turnaround is now two pictures of four figures.
+- **Engine**: people marked `paint: 'watercolour'` are not sharpened and get less of the blue shade, because the painting brings its own. People without the mark look exactly as before, so older worlds do not change.
+- **Cutting**: `cast` removes the white rim, calms small dapples, finds the face by itself and lets what is left of it run together. In side views it turns forehead, nose, lips and chin into one soft curve. An earlier trial needed the faces marked by hand and a face could still be detected in 6 of 56 views. In the 16 views of the two example people none was detected.
+- **Check**: `people` compares the sharpness of each person with the scenery and no longer asks for crisp ink lines.
+
+Two prompt problems came up. Copying a picture to get the other side added small dapples and crinkled hair, and a wristwatch vanished from the side view. Saying that the washes must stay as calm as in the attachment, and naming small items figure by figure, fixed both.
+
+![A character sheet made with the new prompt](images/20-watercolour-character-sheet.jpg)
+
+**Rule:** people are painted like the world they stand in, and nobody has a readable face.
 
 ---
 

@@ -3,17 +3,17 @@ name: yumekai
 description: Turn reference images or videos into an explorable interactive 3D
   web world in the user's approved Japanese anime style (blue-white, overexposed
   sunlight, pale blue shade, glow and light shafts, layered clouds, lush clumped
-  grass). People become hand-drawn anime characters with their own character
+  grass). People become blurred, hand-painted watercolour figures, as in a dream, with their own character
   sheets, and places the reference never shows fade into the sky like a dream.
   Use when the user sends a picture, video or link and wants a 3D scene, world,
-  web app or film in this anime style, wants anime characters designed for such
-  a world ("角色設定", "動漫人物"), or asks for "Yumekai", "anime world", "3D 動漫場景", "動漫風世界" or a
+  web app or film in this anime style, wants characters designed for such
+  a world ("角色設定", "動漫人物", "水彩人物"), or asks for "Yumekai", "anime world", "3D 動漫場景", "動漫風世界" or a
   dream-like world ("夢境").
 ---
 
 # Yumekai
 
-Turn reference images or videos into an explorable 3D web world that looks like a modern Japanese anime background. The reference decides what is in the world: place, layout, camera, objects, time of day, weather. It never decides the tone. The style is locked: blue-white and overexposed, the look the user approved in the countryside example. A dark, warm or high-contrast photo is still rendered in that tone. What the reference shows is drawn in detail, and what it never shows fades into the sky, like walking into a dream. People are redrawn as anime characters, recognisable but in this style. Deliver one offline HTML file.
+Turn reference images or videos into an explorable 3D web world that looks like a modern Japanese anime background. The reference decides what is in the world: place, layout, camera, objects, time of day, weather. It never decides the tone. The style is locked: blue-white and overexposed, the look the user approved in the countryside example. A dark, warm or high-contrast photo is still rendered in that tone. What the reference shows is drawn in detail, and what it never shows fades into the sky, like walking into a dream. People are repainted in the same watercolour, with faces too blurred to read, and stay recognisable by hair, clothes and posture. Deliver one offline HTML file.
 
 Read `references/style.md` before touching light, colour, clouds or grass, `references/scene-format.md` before writing a scene, and `references/people.md` whenever a person is in the picture or the user asks for characters.
 
@@ -24,7 +24,7 @@ Read `references/style.md` before touching light, colour, clouds or grass, `refe
 3. Follow the reference's time of day and weather with the matching look. Never fall back to a sunny day because it is easier. A daytime photo that is dark because of shade or a dim camera is still a sunny day: use `day` and the shaded-place recipe in `references/style.md`.
 4. Use the dream fade for every world made from a reference (`dream` in the scene, see `references/style.md`). Do not present invented surroundings as if the reference had shown them. Leave it out only when the user asks for a complete world, or when there is no reference.
 5. Put the effort where the reference looks: the covered places get the full detail. Complete the rest simply (backs of houses, ground, some trees), because the dream fades it into the sky.
-6. Accept any subject. Cities and interiors are reinterpreted with simplified models. People are never modelled in 3D, the user rejected that twice. Design each one as a Japanese anime character first (a character sheet), then place the drawings with `kit.actor`, as `references/people.md` describes. List what was simplified or guessed in the final reply.
+6. Accept any subject. Cities and interiors are reinterpreted with simplified models. People are never modelled in 3D, the user rejected that twice. Design each one first (a character sheet), then place the paintings with `kit.actor`, as `references/people.md` describes. They are dreamlike watercolours without ink lines and without readable faces. Do not go back to line drawings or clear faces unless the user asks for them in this task. List what was simplified or guessed in the final reply.
 7. Fill the covered places with specific, believable things: poles and wires, signs, walls, vending machines, laundry, flowers at the roadside. An empty field with nice light was not enough.
 8. Keep the standard controls: look (a click locks the mouse, then moving it turns the view without holding a button, Esc releases it; dragging on phones), walk (also on phones), zoom, part the grass, switch shots, play, change the time or weather. The dream is the only mode: there is no button, key or slider to switch it off or change the fade distance. Add scene actions (such as calling a train) only when they suit the place.
 9. If you can view images, look at the references and at your own renders. If you cannot, work from the text maps and the `tone` numbers and say so. Never claim to have seen an image you only measured.
@@ -57,12 +57,12 @@ Set `AW=<skill folder>/scripts/aw.mjs`. Run everything after step 1 inside the w
 - Every day shot prints `blue-white ok`, whatever the reference looks like. Follow the reference's own tone only when the user asks for it in this task.
 - Reference shots print `dream keeps` 90% or more, and the extra views roughly 20% to 90%. A view that keeps almost nothing is only sky, so replace it.
 - Clouds, sky and grass follow the rules in `references/style.md`.
-- Everyone in the reference is recognisable, stands in the right place, and `people` reports no unexplained problem.
+- Everyone in the reference is recognisable without a readable face from any side, has no lines or white rim, stands in the right place, and `people` reports no unexplained problem.
 - `check` prints ALL PASSED. It includes the mouse lock, the people from all sides, the dream (on from the start, no controls for it), every look, the phone layout and at least 40 fps.
 
 Mean colour error is only a rough guide, and it goes up when a dark photo becomes a blue-white scene. That is expected. Structure and light matter more than a low number.
 
 ## Final reply
 
-Link the world, show the comparison image and the character sheets. Say what was matched, what was simplified or guessed (also about people: parts the photo hides, age and character), which places fade because the reference never showed them, what was tested and the measured frame rate. Mention that people are flat drawings: the picture changes as you walk round them, and they look flat from high above. Finish by asking whether to publish it.
+Link the world, show the comparison image and the character sheets. Say what was matched, what was simplified or guessed (also about people: parts the photo hides, age and character), which places fade because the reference never showed them, what was tested and the measured frame rate. Mention that the blurred faces are intended, and that people are flat paintings: the picture changes as you walk round them, and they look flat from high above. Finish by asking whether to publish it.
 
