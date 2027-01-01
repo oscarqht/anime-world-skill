@@ -1,0 +1,53 @@
+Installed anime-world: 35 files. Repo skills/yumekai: 35 files.
+Only installed: none | Only in repo: none
+Byte for byte the same: 30
+Different only in the skill name: 5 (SKILL.md, assets/engine/package.json, assets/engine/src/index.html, assets/engine/src/main.js, scripts/aw.mjs)
+Other differences: 0 
+
+===== full check with the installed skill
+[browser] quick ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version) accelerated
+[browser] full ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version) accelerated
+{
+ "mouseLock": true,
+ "mouseLook": true,
+ "mouseRelease": true,
+ "dragLook": true,
+ "zoom": true,
+ "walk": true,
+ "rise": true,
+ "shotKeys": true,
+ "shotButtons": true,
+ "look evening": true,
+ "look night": true,
+ "look rain": true,
+ "look snow": true,
+ "look day": true,
+ "person student": true,
+ "person commuter": true,
+ "noDreamControls": true,
+ "dreamDefault": true,
+ "dreamStays": true,
+ "dreamFade": true,
+ "dreamBack": true,
+ "film": true,
+ "hideControls": true,
+ "offline": true,
+ "phoneLayout": true,
+ "fps": {
+  "shot 1": 60,
+  "shot 2": 60,
+  "shot 3": 60,
+  "shot 4": 60,
+  "shot 5": 60,
+  "shot 6": 60,
+  "evening": 60,
+  "night": 60,
+  "rain": 60,
+  "snow": 60
+ },
+ "renderScale": 1,
+ "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)"
+}
+no console errors
+ALL PASSED
+exit 0

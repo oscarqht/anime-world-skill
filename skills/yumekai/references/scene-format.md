@@ -38,7 +38,7 @@ Order inside `build`: roads, buildings and props, plants, `ground`, `range`, `tu
 - **Houses**: `house(x, z, { yaw, w, d, roof, wall })`, `farmhouse(x, y, z, yaw)`, `storehouse(x, y, z, yaw)`, `building(x, z, { yaw, w, d, floors, color, trim, lit, shop, sign })`. `shop` is an awning colour or true, `sign` a registered sign, `lit` the share of glowing windows at night
 - **Edges**: `wall(points, { h, t, k: 6 stone | 4 concrete | 2 boards, color, cap })`, `guardRail(points)`
 - **Street**: `pole(x, z, { yaw, trafo: 0..2, lamp })` returns a top, `powerLine([tops])`, `woodPole`, `span(a, b, sag, width)` for a wire, `streetLamp(x, y, z, yaw, h)`, `vending(x, y, z, yaw, 'v1' | 'v2', color)`, `bin`, `busShelter`, `busSign`, `postBox`, `shopFlag`, `mirror`, `stopSign`, `bicycle`, `bench`, `car(x, y, z, yaw, color)`, `laundry`, `scarecrow`, `torii`
-- **People**: `actor({ cast, x, y, z, yaw })` places a drawn character, see `people.md`. `person(x, y, z, yaw, { h, top, bottom, hair, skirt })` is a plain doll without a face, only for people far from every place the viewer can reach
+- **People**: `actor({ cast, x, y, z, yaw })` places a painted person, see `people.md`. `person(x, y, z, yaw, { h, top, bottom, hair, skirt })` is a plain doll without a face, only for people far from every place the viewer can reach
 - **Signs and light**: `sign(x, y, z, yaw, w, h, name, glow)`, `light(x, y, z, radius, [r, g, b])`. Lights work in evening and night looks, and the nearest 8 are used
 - **Railway** along x: `track(y, z, crossingX or null)`, `crossing(x, y, z, 1 | -1)`, `train(y, z)`, then `return kit.railway('Call train')`
 - **Helpers**: `clear(x, z, w, d, yaw)` keeps grass away from custom pieces, `rnd(a, b)`, `seed(n)`, `hex('#aabbcc')`
@@ -55,4 +55,4 @@ Custom materials made with `mat()` fade by themselves when their fragment shader
 
 ## Budget
 
-The dream fade measures the reference views once while loading (0.4 to 1.1 s on an M1 Pro). It is exact to between half a metre and a metre within 64 m of the reference cameras and works by direction beyond that. Up to about 60,000 triangles, 50,000 leaf cards and 1.1 million blades hold 60 fps on an M1 Pro. A drawn person costs almost no speed and adds 0.3 to 0.9 MB to the file. The viewer lowers its own resolution when a machine is slower.
+The dream fade measures the reference views once while loading (0.4 to 1.1 s on an M1 Pro). It is exact to between half a metre and a metre within 64 m of the reference cameras and works by direction beyond that. Up to about 60,000 triangles, 50,000 leaf cards and 1.1 million blades hold 60 fps on an M1 Pro. A painted person costs almost no speed and adds 0.3 to 0.9 MB to the file. The viewer lowers its own resolution when a machine is slower.

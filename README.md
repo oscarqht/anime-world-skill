@@ -1,6 +1,6 @@
 # Yumekai · 日本動漫風格 3D 世界
 
-An agent skill that turns a reference picture or video into an **explorable 3D web world in a modern Japanese anime look**: blue-white overexposed sunlight, pale blue shade, glow and light shafts, layered summer clouds and lush clumped grass. People become hand-drawn anime characters with their own character sheets. Places the reference never shows **fade into the sky like a dream**.
+An agent skill that turns a reference picture or video into an **explorable 3D web world in a modern Japanese anime look**: blue-white overexposed sunlight, pale blue shade, glow and light shafts, layered summer clouds and lush clumped grass. People become blurred watercolour figures, as in a dream: no ink lines, no readable face, but you still know who it is by hair, clothes and posture. Places the reference never shows **fade into the sky like a dream**.
 
 The result is one offline HTML file you can walk around in, on desktop or phone.
 
@@ -21,7 +21,7 @@ The result is one offline HTML file you can walk around in, on desktop or phone.
 
 1. **Study** the reference: videos are split at cuts, and every shot gets a colour map and light statistics.
 2. **Plan** the shots: each reference still becomes a camera with the same framing, plus a few views that show the dream edge.
-3. **People** (if any) are designed as Japanese anime characters first: an image model draws a character sheet and a turnaround, which are cut into drawings and placed as 8-direction billboards. People are never modelled in 3D.
+3. **People** (if any) are painted in the same watercolour as the scenery, with faces deliberately too blurred to recognise: an image model paints a character sheet and a turnaround, which are cut out, cleaned of white rims and leftover features, and placed as 8-direction billboards. People are never modelled in 3D.
 4. **Build** `src/scene.js` from a kit of about 45 parts (roads, houses, poles and wires, trees, water…), then grass.
 5. **Refine** against the reference until horizon and main shapes sit within about 5% of the frame, and every day shot passes the `blue-white` tone check.
 6. **Check** controls, mouse lock, every look (day, sunset, deep night, rain, snow), the dream fade, phone layout and frame rate (40 fps or more).

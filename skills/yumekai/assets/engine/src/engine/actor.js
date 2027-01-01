@@ -1,4 +1,4 @@
-// People drawn by hand, like the character cels of an anime film. Each person is one upright card that always shows
+// People painted by hand, in the same watercolour as the scenery. Each person is one upright card that always shows
 // the drawing for the side you are looking at. The card takes sunlight, shade, lamps and haze from the scene, and casts
 // the shadow of the drawing the sun sees. The drawings are cut from character sheets by `aw.mjs cast`.
 import * as T from 'three';
@@ -7,8 +7,10 @@ import * as K from './core.js';
 const VS = `in vec2 aQ; uniform vec3 uAt,uRt,uUpv; uniform vec4 uBox; out vec2 vQ; out vec3 vP;
 void main(){vQ=mix(uBox.xy,uBox.zw,aQ);vP=uAt+uRt*vQ.x+uUpv*vQ.y;gl_Position=projectionMatrix*viewMatrix*vec4(vP,1.);}`;
 
+// wash: painted in watercolour (`paint: 'watercolour'` in the cast). Its soft edges stay soft, and it gets less of the blue shade, because
+// the painting has its own. Without the mark a person is an inked drawing of an older world, which looks as it always did.
 // R = place on the card in metres (x0,y0,x1,y1), T = place in the picture (u,v,du,dv, du negative when mirrored)
-const FS = `
+const FS = wash => `
 #define CEL 1.
 uniform sampler2D uArt,uForm; uniform vec4 uRA,uTA,uRB,uTB,uRC,uTC,uSw[3]; uniform vec2 uMx,uLift2; uniform vec3 uRt,uUpv,uTo,uFoot,uBreath; uniform float uDeep;
 in vec2 vQ; in vec3 vP;
@@ -16,7 +18,7 @@ in vec2 vQ; in vec3 vP;
 float lum(vec2 p){vec4 t=textureLod(uArt,p,0.);return dot(t.rgb,vec3(.3,.59,.11))+t.a*.6;}
 float line(vec2 p,vec2 o){return min(1.,length(vec2(lum(p+vec2(o.x,0.))-lum(p-vec2(o.x,0.)),lum(p+vec2(0.,o.y))-lum(p-vec2(0.,o.y))))*2.2);}
 vec4 art(vec4 R,vec4 T,vec2 q,out vec2 uv){vec2 k=(q-R.xy)/(R.zw-R.xy);uv=T.xy+T.zw*clamp(k,0.,1.);vec2 e=step(vec2(0.),k)*step(k,vec2(1.)),px=1./vec2(textureSize(uArt,0)),o=px*.75;
- vec4 c=texture(uArt,uv,-.6);float g=clamp((1.1-length(dFdx(uv)/px))*2.5,0.,1.);
+ vec4 c=texture(uArt,uv${wash ? '' : ',-.6'});float g=${wash ? '0.' : 'clamp((1.1-length(dFdx(uv)/px))*2.5,0.,1.)'};
  if(g>0.)c=mix(c,textureLod(uArt,uv-px*.9*vec2(line(uv+vec2(o.x,0.),o)-line(uv-vec2(o.x,0.),o),line(uv+vec2(0.,o.y),o)-line(uv-vec2(0.,o.y),o)),0.),g);return c*e.x*e.y;}
 void main(){
  vec2 q=vQ; q.y-=uBreath.x*smoothstep(uBreath.y,uBreath.z,q.y);
@@ -29,7 +31,7 @@ void main(){
  // shadows of the surroundings are read a little in front of the card, or its own shadow would cut it in two
  float sh=smoothstep(.25,.75,shadowAt(vP+sH*(uDeep-dot(vP-uFoot,sH)),sH,.02)),nl=dot(N,uSun),m=mix(smoothstep(-.05,.12,nl),smoothstep(-.14,.22,nl),skin)*sh;
  float t=smoothstep(-.05,.35,dot(N,normalize(vec3(uSun.x*.9,.72,uSun.z*.25))));
- vec3 cloth=mix(uShade,vec3(dot(uShade,vec3(.3,.59,.11))),.42)*1.24; // a little less blue than the scenery, or a yellow shirt turns grey
+ vec3 cloth=mix(uShade,vec3(dot(uShade,vec3(.3,.59,.11))),${wash ? '.74' : '.42'})*1.24; // a little less blue than the scenery, or a yellow shirt turns grey
  vec3 dk=al*mix(cloth,uShade*vec3(1.62,1.35,1.02),skin)*mix(.93,1.03,t)+uLift*(.30+.55*dot(al,vec3(.333)));
  vec3 lt=al*uLit*mix(vec3(uLift2.x),uLift2.y*vec3(1.,.985,.93),skin);
  dk=mix(dk,lt,.16); vec3 o=mix(dk,lt,m);o=mix(o,o*uTerm,m*(1.-m)*1.6);if(uLN>0)o+=al*lampAt(vP,N)*.9;
@@ -55,7 +57,7 @@ export function createActor(add, o) {
   const sides = views.filter(v => !v.close), holds = (v, a, slack) => turn(a, v.lo - slack) <= v.hi + slack, pick = a => sides.find(v => holds(v, a, 0)) || sides[0];
   const V3 = () => ({ value: new T.Vector3() }), V4 = () => ({ value: new T.Vector4() }), tex = { uArt: { value: null }, uForm: { value: null } }, foot = { value: at.clone() };
   const own = () => ({ ...tex, uAt: V3(), uRt: V3(), uUpv: { value: new T.Vector3(0, 1, 0) }, uTo: V3(), uBox: V4(), uRA: V4(), uTA: V4(), uFoot: foot });
-  const front = K.mat(VS, FS, { alphaToCoverage: true, dream: 'point' }); front.uniforms = { ...K.U, ...own(), uRB: V4(), uTB: V4(), uRC: V4(), uTC: V4(), uSw: { value: [0, 1, 2].map(() => new T.Vector4()) }, uMx: { value: new T.Vector2() }, uLift2: { value: new T.Vector2(...(o.light || [.93, .90])) }, uBreath: { value: new T.Vector3(0, (o.breathe?.[0] ?? .55 * cast.h) * k, (o.breathe?.[1] ?? .92 * cast.h) * k) }, uDeep: { value: .3 * (o.h ?? cast.h) / 1.7 } };
+  const front = K.mat(VS, FS((o.paint ?? cast.paint) === 'watercolour'), { alphaToCoverage: true, dream: 'point' }); front.uniforms = { ...K.U, ...own(), uRB: V4(), uTB: V4(), uRC: V4(), uTC: V4(), uSw: { value: [0, 1, 2].map(() => new T.Vector4()) }, uMx: { value: new T.Vector2() }, uLift2: { value: new T.Vector2(...(o.light || [.93, .90])) }, uBreath: { value: new T.Vector3(0, (o.breathe?.[0] ?? .55 * cast.h) * k, (o.breathe?.[1] ?? .92 * cast.h) * k) }, uDeep: { value: .3 * (o.h ?? cast.h) / 1.7 } };
   const cut = K.depthMat(VS, DEPTH_FS); cut.uniforms = { ...K.U, ...own() };
   const quad = new T.BufferGeometry(); quad.setAttribute('aQ', new T.BufferAttribute(new Float32Array([0, 0, 1, 0, 1, 1, 0, 1]), 2)); quad.setIndex([0, 1, 2, 0, 2, 3]);
   const mesh = add(quad, front, cut), seen = new WeakMap(), to = new T.Vector3();
